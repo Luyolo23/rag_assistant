@@ -1,0 +1,21 @@
+# --- Web API ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9      # required by FastAPI for file uploads
+pydantic-settings>=2.4       # loads settings from environment / .env
+
+# --- Database ---
+sqlalchemy>=2.0
+psycopg[binary]>=3.2         # PostgreSQL driver (v3) with bundled libpq
+pgvector>=0.3                # pgvector column type + distance operators for SQLAlchemy
+
+# --- RAG building blocks (LangChain) ---
+langchain-core>=0.3          # prompts, output parsers
+langchain-text-splitters>=0.3
+langchain-openai>=0.2        # OpenAI embeddings + chat models
+langchain-anthropic>=0.3     # Optional: Claude as the answering model
+pypdf>=4.0                   # PDF text extraction
+fastembed>=0.4               # Optional: free local embeddings (EMBEDDING_PROVIDER=local)
+
+# --- Testing ---
+pytest>=8.0
